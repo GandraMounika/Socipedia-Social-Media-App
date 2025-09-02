@@ -1,58 +1,27 @@
-# MERN Social Media App
+# 🌐 Socipedia - Social Media Web Application
 
-This is a social media app built using the MERN stack. It includes authentication, posts, likes, comments, and follows.
+Socipedia is a full-stack social media web application where users can connect, share posts, like, and comment.  
+It’s built with the **MERN stack** and deployed on **Vercel** and **Render**.
 
-## Screenshots
+---
 
-### Home Page
-![Home Page](./images/home.png)
-
-### Profile Page
-![Profile Page](./images/singup.png)
-
-
-## Features
-
-- Authentication
-- Posts
-- Likes
-- Comments
-- Follows
-
-## Technologies
-
-- MongoDB
-- Express
-- React
+## 🛠️ Tech Stack
+- React.js
 - Node.js
+- Express.js
+- MongoDB (Mongoose)
 
-## Installation
+### Deployment:
+- Vercel (Frontend)
+- Render (Backend)
 
-1. Clone the repository
-```bash
-git clone https://github.com/imabhinavdev/mern-social-media.git
-```
+---
 
-2. Install dependencies
-```bash
-cd mern-social-media
-```
-
-3. Install server dependencies
-```bash
-cd server
-npm install
-```
-
-4. Install client dependencies
-```bash
-cd client
-npm install
-```
-
-5. Run the app
-```bash
-cd server
-npm run start
-```
-
+## ✨ Features
+- 🔑 User Authentication (Register & Login with JWT)
+- 📝 Create posts
+- 🧑‍🤝‍🧑 Add new friends
+- ❤️ Like & comment on posts
+- 👤 User profile management
+- 🔒 Secure password handling
+- 📱 Responsive design
